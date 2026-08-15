@@ -12,7 +12,7 @@ Campaign layer: **https://omnidel-ai.github.io/bks-brand-system-preview/**
 
 Source (OmniDel.ai GitHub org, isolated preview repo): https://github.com/Omnidel-ai/bks-brand-system-preview
 
-Vercel (isolated project on the OmniDel team, new — does not overwrite the older demo): **https://bks-brand-system-preview.vercel.app/brand.html**
+Vercel: a new isolated project named `bks-brand-system-preview` is intended on the OmniDel team. CLI deploy hung (same as the Durga Puja preview). **Do not send Ram Sir to a Vercel URL until that project is linked.** Use GitHub Pages above.
 
 ---
 
