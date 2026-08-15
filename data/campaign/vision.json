@@ -1,0 +1,27 @@
+{
+  "status": "PROPOSED — PENDING APPROVAL",
+  "sourceId": "SRC-BKS-001",
+  "geography": {
+    "unitDiscussed": "West Bengal assembly constituency",
+    "discussedAs": "approximately 295",
+    "verifiedCount": 294,
+    "verifiedSource": "SRC-ECI-001",
+    "displayRule": "Show 294 as verified. Show 295 as the discussion approximation. Never use party-wise results."
+  },
+  "sketch": {
+    "peoplePerUnit": { "value": 15, "status": "PROPOSED", "note": "Approximate from discussion, not a roster rule." },
+    "farmerTarget": { "value": 5000, "status": "PROPOSED", "note": "295 × 15 is arithmetic of a sketch. 294 × 15 = 4,410. Do not hide the difference." },
+    "seedFundingPerFarmerInr": { "value": 100000, "status": "PENDING APPROVAL", "label": "₹1 lakh seed-funding concept" },
+    "not": [
+      "An approved government programme",
+      "A guaranteed BKS disbursement",
+      "A live donation campaign",
+      "An electoral drive"
+    ]
+  },
+  "transparencyFuture": {
+    "status": "ARCHITECTURE ONLY",
+    "couldIncludeLater": ["named vehicle", "eligibility rules", "public count of participants", "use-of-funds categories", "independent note"],
+    "doNotInventNow": ["80G number", "bank details", "escrow provider", "impact KPIs"]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "modules": [
+    {
+      "id": "ifs-what",
+      "title": "What it is",
+      "plainLanguage": "A farm planned so field, animals, pond, trees and residues help each other. Waste is treated as a resource in the wrong place.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-IFS-002", "SRC-IFS-001"]
+    },
+    {
+      "id": "ifs-crop-livestock",
+      "title": "Crop and animals",
+      "plainLanguage": "Most Indian small farms already mix crops and livestock. Integration means the mix is planned: fodder, dung, milk, labour — not two separate struggles.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-IFS-003", "SRC-IFS-004"]
+    },
+    {
+      "id": "ifs-fish",
+      "title": "Rice, pond and fish",
+      "plainLanguage": "In Bengal, water is part of the farm. Rice–fish in flooded fields and small backyard ponds are documented public research themes, including work that involves women.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-AQ-001", "SRC-AQ-002", "SRC-WB-005"]
+    },
+    {
+      "id": "ifs-horticulture",
+      "title": "Horticulture",
+      "plainLanguage": "Vegetables, fruit and flowers can sit beside grain. A Nadia study found fruit-and-flower plus dairy among the stronger combinations it tested — that is one study, not a statewide average.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-WB-003", "SRC-WB-001"]
+    },
+    {
+      "id": "ifs-recycle",
+      "title": "Soil, residue, biogas",
+      "plainLanguage": "Compost, vermicompost and small biogas units turn residue into fertility and fuel. The BCKV research farm published recycled nutrient figures for its own 0.66 ha model.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-WB-001", "SRC-IFS-001"]
+    },
+    {
+      "id": "ifs-water",
+      "title": "Raised and sunken beds",
+      "plainLanguage": "In low Gangetic land, raised beds can hold vegetables while sunken beds hold rice and fish in the rains. This is a published BCKV / AICRP design, not a BKS invention.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-WB-001"]
+    },
+    {
+      "id": "ifs-market",
+      "title": "Storage, value, collectives",
+      "plainLanguage": "Public policy already points smallholders to FPOs for bargaining and markets. BKS can explain that idea. It does not, in this artifact, operate a warehouse or a shop.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-FPO-002", "SRC-FPO-003", "SRC-GOV-001"]
+    },
+    {
+      "id": "ifs-rural-economy",
+      "title": "Beyond the plot",
+      "plainLanguage": "State homestay and tourism policy already imagines farm and village hospitality beside cultivation. That is an ecosystem possibility for a rural household — not a live BKS tourism product.",
+      "status": "VERIFIED",
+      "sourceIds": ["SRC-TOUR-001", "SRC-TOUR-002", "SRC-GOV-002"]
+    }
+  ]
+}

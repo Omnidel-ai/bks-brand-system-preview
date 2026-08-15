@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "model": "ONE CORE + REGIONAL EXPRESSION",
+    "overrideRule": "A state may override language, photography, local agriculture copy, leadership people, and presence data. A state may not override logo, core digital palette, type roles, or component anatomy."
+  },
+  "national": {
+    "id": "in",
+    "name": "Bharatiya Krishak Samaj",
+    "short": "BKS National",
+    "status": "CORE",
+    "languages": ["en", "hi"],
+    "fallbackLanguage": "en",
+    "urls": {
+      "chapterSite": "UNVERIFIED — no dedicated national chapter site found for this entity",
+      "presidentProfile": "https://krishan-bir-chaudhary.vercel.app/",
+      "doNotUse": "https://bks.org.in/"
+    },
+    "inherits": "core"
+  },
+  "chapters": [
+    {
+      "id": "wb",
+      "name": "Bharatiya Krishak Samaj, West Bengal",
+      "short": "BKS West Bengal",
+      "status": "ACTIVE",
+      "maturity": "Strongest verified digital chapter",
+      "languages": ["bn", "en", "hi"],
+      "defaultLanguage": "bn",
+      "fallbackLanguage": "en",
+      "urls": {
+        "production": "https://www.bkswbengal.org/",
+        "stagingRepo": "https://github.com/asitsarkar-crypto/bks-west-bengal-website",
+        "legacyArchived": "https://github.com/Rambadrinathan/bks-bangla"
+      },
+      "leadership": ["krishan-bir-chaudhary", "mahacharya-sourabh-j-sarkar", "subhasis-ghosh"],
+      "presence": {
+        "architecture": ["state", "district", "block", "member"],
+        "districtsPublished": 23,
+        "active": ["paschim-medinipur"],
+        "indicated": ["north-24-parganas"],
+        "upcoming": "all other listed WB districts",
+        "membersVerified": ["Buddhadeb Patra", "Rajib Lochan Dey", "Apurba Bera"],
+        "memberTitles": "NOT PUBLISHED — do not invent designations"
+      },
+      "ia": {
+        "core": ["/", "/about", "/west-bengal", "/leadership", "/presence", "/media", "/apply"],
+        "optional": ["/ai", "/sri", "/digital-creators", "/appointment"],
+        "external": ["/national-president → krishan-bir-chaudhary.vercel.app"]
+      },
+      "overrides": {
+        "language": true,
+        "photography": true,
+        "colour": false,
+        "logo": false,
+        "typeRoles": false
+      }
+    },
+    {
+      "id": "od",
+      "name": "Bharatiya Krishak Samaj, Odisha",
+      "short": "BKS Odisha",
+      "status": "ACTIVE",
+      "maturity": "Companion chapter site — same brand as WB",
+      "languages": ["en", "hi", "or"],
+      "defaultLanguage": "en",
+      "fallbackLanguage": "en",
+      "urls": {
+        "production": "https://bks-orissa.vercel.app/",
+        "statedOnSite": "www.bksorissa.org — SOURCE-SUPPLIED / PENDING DNS CONFIRMATION",
+        "githubInOmnidelAi": "NOT FOUND"
+      },
+      "leadership": ["krishan-bir-chaudhary", "nibedita-nayak-baliarsingh"],
+      "presence": {
+        "architecture": ["state", "district", "block", "member"],
+        "districtsPublished": "empty until official names supplied",
+        "membersVerified": []
+      },
+      "ia": {
+        "core": ["/", "About BKS", "Odisha", "Leadership", "Presence", "Media", "Apply"],
+        "optional": ["Agriculture"],
+        "external": ["National President profile"]
+      },
+      "overrides": {
+        "language": true,
+        "photography": true,
+        "colour": false,
+        "logo": false,
+        "typeRoles": false
+      }
+    },
+    {
+      "id": "ka",
+      "name": "Bharatiya Krishak Samaj, Karnataka",
+      "short": "BKS Karnataka",
+      "status": "FUTURE — EMPTY STATE",
+      "maturity": "No verified chapter website, logo variant, leadership list, or presence data found in workspace, Omnidel-ai org, or public chapter URLs.",
+      "languages": ["en", "kn", "hi"],
+      "defaultLanguage": "PENDING APPROVAL",
+      "fallbackLanguage": "en",
+      "urls": { "production": "UNVERIFIED" },
+      "leadership": ["krishan-bir-chaudhary"],
+      "presence": { "architecture": ["state", "district", "block", "member"], "membersVerified": [] },
+      "overrides": { "language": true, "photography": true, "colour": false, "logo": false }
+    },
+    {
+      "id": "mh",
+      "name": "Bharatiya Krishak Samaj, Maharashtra",
+      "short": "BKS Maharashtra",
+      "status": "FUTURE — EMPTY STATE",
+      "maturity": "No verified chapter website, logo variant, leadership list, or presence data found.",
+      "languages": ["en", "mr", "hi"],
+      "defaultLanguage": "PENDING APPROVAL",
+      "fallbackLanguage": "en",
+      "urls": { "production": "UNVERIFIED" },
+      "leadership": ["krishan-bir-chaudhary"],
+      "presence": { "architecture": ["state", "district", "block", "member"], "membersVerified": [] },
+      "overrides": { "language": true, "photography": true, "colour": false, "logo": false }
+    }
+  ],
+  "languages": {
+    "en": { "name": "English", "native": "English", "dir": "ltr", "fontNotes": "Hind Siliguri / Hind / system" },
+    "hi": { "name": "Hindi", "native": "हिन्दी", "dir": "ltr", "fontNotes": "Nirmala UI / Noto Sans Devanagari / Hind" },
+    "bn": { "name": "Bengali", "native": "বাংলা", "dir": "ltr", "fontNotes": "Baloo Da 2 + Hind Siliguri required. Do not rely on Latin-only fonts." },
+    "or": { "name": "Odia", "native": "ଓଡ଼ିଆ", "dir": "ltr", "fontNotes": "Noto Sans Oriya / Nirmala UI. Odisha site offers Odia. Display font Baloo Da 2 does not cover Odia — use text family + Oriya fallback." },
+    "kn": { "name": "Kannada", "native": "ಕನ್ನಡ", "dir": "ltr", "fontNotes": "Noto Sans Kannada / Nirmala UI. No verified Karnataka site yet." },
+    "mr": { "name": "Marathi", "native": "मराठी", "dir": "ltr", "fontNotes": "Devanagari stack shared with Hindi. No verified Maharashtra site yet." }
+  },
+  "presenceModel": {
+    "entities": [
+      { "type": "National", "fields": ["id", "name", "languages"] },
+      { "type": "State", "fields": ["id", "name", "languages", "status"] },
+      { "type": "District", "fields": ["id", "officialName", "status", "i18nName"] },
+      { "type": "Block", "fields": ["id", "districtId", "name", "status"], "note": "Schema exists; no verified block names published." },
+      { "type": "Representative", "fields": ["id", "name", "role", "districtId", "blockId", "contact"], "role": "Publish only when verified. Empty allowed." }
+    ],
+    "districtStatus": ["active", "indicated", "upcoming", "empty"],
+    "emptyCopy": {
+      "en": "Presence will be published when official names are supplied.",
+      "hi": "आधिकारिक नाम मिलने पर उपस्थिति प्रकाशित होगी।",
+      "bn": "আনুষ্ঠানিক নাম পাওয়া গেলে উপস্থিতি প্রকাশ করা হবে।",
+      "or": "ସରକାରୀ ନାମ ମିଳିଲେ ଉପସ୍ଥିତି ପ୍ରକାଶ କରାଯିବ।"
+    }
+  },
+  "websiteIA": [
+    { "path": "/", "class": "CORE" },
+    { "path": "/about", "class": "CORE" },
+    { "path": "/leadership", "class": "CORE" },
+    { "path": "/presence", "class": "CORE" },
+    { "path": "/media", "class": "CORE" },
+    { "path": "/contact-or-apply", "class": "CORE" },
+    { "path": "/agriculture", "class": "OPTIONAL" },
+    { "path": "/initiatives", "class": "OPTIONAL" },
+    { "path": "/gallery", "class": "OPTIONAL" },
+    { "path": "/resources", "class": "OPTIONAL" },
+    { "path": "/national-president", "class": "CORE as external profile link" },
+    { "path": "/sri", "class": "STATE-SPECIFIC / CAMPAIGN-SPECIFIC (WB)" },
+    { "path": "/digital-creators", "class": "STATE-SPECIFIC (WB)" },
+    { "path": "/ai", "class": "OPTIONAL vision page (WB)" },
+    { "path": "/appointment", "class": "STATE-SPECIFIC (WB 30 June 2026)" }
+  ]
+}

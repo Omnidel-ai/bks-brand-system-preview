@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "id": "krishak-samaj-ifs-2026",
+    "version": "1.1.0",
+    "status": "PROPOSED — PENDING APPROVAL",
+    "layer": "campaign",
+    "cannotChange": ["logo", "core colours", "verified titles"],
+    "seasonalExpression": "durga-puja-2026"
+  },
+  "naming": {
+    "publicWorkingTitle": "Krishak Samaj — Integrated Farming (West Bengal)",
+    "seasonalKicker": "Durga Puja 2026 gathering season",
+    "notASeparateBrand": true
+  },
+  "heroDirections": [
+    {
+      "id": "H1",
+      "line": "The farm is a living system. The Samaj is how that knowledge travels.",
+      "selected": true,
+      "why": "Puts IFS and organisation in one sentence. No AI. No unapproved money. No festival costume."
+    },
+    {
+      "id": "H2",
+      "line": "One Krishak Samaj. Many farms. One Bengal conversation.",
+      "selected": false,
+      "why": "Strong mobilisation, weak on what integrated farming is."
+    },
+    {
+      "id": "H3",
+      "line": "From the Puja gathering to the paddy field.",
+      "selected": false,
+      "why": "Season-first; risks reading as a Durga Puja website."
+    },
+    {
+      "id": "H4",
+      "line": "Knowledge, community, and a seed of capital.",
+      "selected": false,
+      "why": "Leads with money that is not approved."
+    },
+    {
+      "id": "H5",
+      "line": "AI that walks with the farmer.",
+      "selected": false,
+      "why": "Makes technology the identity. Rejected."
+    }
+  ],
+  "narrativeBeats": [
+    { "n": 1, "q": "What is this?", "a": "A campaign layer inside Bharatiya Krishak Samaj: organise farmer knowledge around integrated farming, using this year’s Durga Puja season in West Bengal as a gathering moment — not as a new brand." },
+    { "n": 2, "q": "Why does it matter?", "a": "Most West Bengal farm households are small. A single crop in a hard year is a thin life. Public research already treats the farm as a mix of field, animals, pond and trees." },
+    { "n": 3, "q": "What is integrated farming?", "a": "A farm planned so one part feeds another — residue to compost, fodder to cattle, pond with rice, trees with crops — instead of one enterprise standing alone." },
+    { "n": 4, "q": "What is already working?", "a": "University IFS models, KVK windows, rice–fish and backyard pond work, FPO policy, and state livelihood clusters already exist. BKS does not pretend to have invented them." },
+    { "n": 5, "q": "What does BKS want to enable?", "a": "A Krishak Samaj conversation: farmers can find the idea in plain language, donors can see a proposed scale, and a future AI helper can explain without inventing schemes." },
+    { "n": 6, "q": "How can a farmer take part?", "a": "First: understand. Then: local conversation during the gathering season. Formal enrolment, lists and money are not open in this artifact." },
+    { "n": 7, "q": "How can a donor support?", "a": "Understand the model and the honesty rules. No collection is live. Architecture is ready for a verified vehicle later." },
+    { "n": 8, "q": "How does AI help?", "a": "Later: explain IFS, help describe a locality without administrative jargon, point to verified modules. It does not replace the Samaj or the KVK." },
+    { "n": 9, "q": "What is the scale?", "a": "Discussion sketch: about fifteen people in each of West Bengal’s assembly areas, towards five thousand farmers, with a seed-funding idea of one lakh rupees each. That is a target concept — not a funded programme." },
+    { "n": 10, "q": "What happens next?", "a": "Ram Sir’s approval of campaign name, geography unit, money rules, Puja presence, and whether this layer may appear on bkswbengal.org." }
+  ],
+  "ia": {
+    "principle": "Two modes. Do not add 15 top-level links.",
+    "modes": ["brand-system", "campaign"],
+    "campaignNav": [
+      { "id": "campaign", "label": "Story" },
+      { "id": "farming", "label": "Integrated farming" },
+      { "id": "vision", "label": "The 5,000 vision" },
+      { "id": "participate", "label": "Participate" },
+      { "id": "ai-layer", "label": "AI & OmniSocial" }
+    ]
+  }
+}

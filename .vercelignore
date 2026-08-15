@@ -1,0 +1,6 @@
+_checkpoints
+_qa
+assets/discovered
+.env
+.env.*
+.git

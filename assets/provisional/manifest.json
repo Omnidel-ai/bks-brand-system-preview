@@ -1,0 +1,128 @@
+{
+  "layer": "assets/provisional",
+  "rule": "Copies only. Discovered originals stay in assets/discovered/. Canonical logos stay in assets/logos/.",
+  "canonicalPreserved": {
+    "seal": {
+      "path": "assets/logos/bks-logo.png",
+      "sha256": "65efd92f4adf6621ffdd75e744913fcaa3cfe66026ea232269e437257a891c88",
+      "bytes": 1185375
+    },
+    "unit": {
+      "path": "assets/logos/bks-logo-unit.png",
+      "sha256": "8f329a4d5b27e1a8eda98fad3c62b7692bbe3f747f7ca69a6ce2d2a3e8ea4573",
+      "bytes": 637767
+    }
+  },
+  "items": [
+    {
+      "id": "BKS-A-002",
+      "provisionalPath": "assets/provisional/seals/bks-seal-live-rgba-candidate.png",
+      "sourcePath": "assets/discovered/west-bengal-site/seal/bks-logo.png",
+      "sha256": "119b25fe27c91fbd0737a07ddffbcea7f83e287a4368479fc75a34838a34aeed",
+      "sha16": "119b25fe27c91fbd",
+      "bytes": 1069496,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Live RGBA 1024 seal. Different artwork from canonical RGB. Not a replacement."
+    },
+    {
+      "id": "BKS-F-001",
+      "provisionalPath": "assets/provisional/leadership/nibedita-nayak-baliarsingh.jpg",
+      "sourcePath": "assets/discovered/odisha-site/assets__nibedita-portrait.jpg",
+      "sha256": "8fab0f7efb9dd53a975043c7d3164a04cb621752e9c830d18cf35f6658abf27f",
+      "sha16": "8fab0f7efb9dd53a",
+      "bytes": 108242,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Odisha 800\u00d71000 dedicated portrait. No BKS office title on the source page."
+    },
+    {
+      "id": "BKS-E-002",
+      "provisionalPath": "assets/provisional/leadership/appointment-chaudhary-sourabh-reena.jpg",
+      "sourcePath": "assets/discovered/west-bengal-site/leadership/appointment-chaudhary-sourabh-reena-02.jpeg",
+      "sha256": "67ff82bd8393991bfb25a9f2007b8f51f514059d366106c17c78046863d3dfd4",
+      "sha16": "67ff82bd8393991b",
+      "bytes": 179134,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Group photograph after 30 June 2026 appointment. Reena has no solo official portrait."
+    },
+    {
+      "id": "BKS-G-001",
+      "provisionalPath": "assets/provisional/members/buddhadeb-patra.jpg",
+      "sourcePath": "assets/discovered/west-bengal-site/other/buddhadeb-patra.jpg",
+      "sha256": "1d479ae7d4534e5795bc9b9bd9b1fd5a05f020577b41dada1b645ebd599a6ca4",
+      "sha16": "1d479ae7d4534e57",
+      "bytes": 37149,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Paschim Medinipur associated member. No published BKS designation."
+    },
+    {
+      "id": "BKS-G-002",
+      "provisionalPath": "assets/provisional/members/rajib-lochan-dey.jpg",
+      "sourcePath": "assets/discovered/west-bengal-site/other/rajib-lochan-dey.jpg",
+      "sha256": "5936f5c3426df8c5d2eb92fcf62f5871b995b7658be48120a84f878a11ca013d",
+      "sha16": "5936f5c3426df8c5",
+      "bytes": 43233,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Paschim Medinipur associated member. No published BKS designation."
+    },
+    {
+      "id": "BKS-G-003",
+      "provisionalPath": "assets/provisional/members/apurba-bera.jpg",
+      "sourcePath": "assets/discovered/west-bengal-site/other/apurba-bera.jpg",
+      "sha256": "9e92397318f4df979d87c84b53887ef573d405f51f8dd6b46773c2488480a1c2",
+      "sha16": "9e92397318f4df97",
+      "bytes": 40102,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Paschim Medinipur associated member. No published BKS designation."
+    },
+    {
+      "id": "BKS-I-001",
+      "provisionalPath": "assets/provisional/documentary/appointment-delegation.jpg",
+      "sourcePath": "assets/discovered/west-bengal-site/events/appointment-group-delegation-01.jpeg",
+      "sha256": "80976ebc474cec9ed9a4251cf98d38326c14d0f86ca00cd2fe883c6322301702",
+      "sha16": "80976ebc474cec9e",
+      "bytes": 140223,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "West Bengal appointment delegation, New Delhi, 30 June 2026."
+    },
+    {
+      "id": "BKS-I-003",
+      "provisionalPath": "assets/provisional/documentary/sapling-presentation.jpg",
+      "sourcePath": "assets/discovered/west-bengal-site/events/hero-plant-presentation.jpeg",
+      "sha256": "4b417a2b55cc1b1f7e97ac13049ddcd08dd86dcdd174c3ba3e039bed73815942",
+      "sha16": "4b417a2b55cc1b1f",
+      "bytes": 290567,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Sapling presentation with BKS representatives after appointment."
+    },
+    {
+      "id": "BKS-J-001",
+      "provisionalPath": "assets/provisional/documentary/mahacharya-tractor-plough.jpg",
+      "sourcePath": "assets/discovered/west-bengal-site/leadership/mahacharya-tractor-plough.jpg",
+      "sha256": "f08eaecb0bc913b1961f206c0574a6639e727e9568b540e47674cdb780c059ad",
+      "sha16": "f08eaecb0bc913b1",
+      "bytes": 176395,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Field documentary. Not a second official headshot."
+    },
+    {
+      "id": "BKS-F-003",
+      "provisionalPath": "assets/provisional/chapter/odisha-letter-handover.jpg",
+      "sourcePath": "assets/discovered/odisha-site/assets__hero-letter-handover.jpg",
+      "sha256": "836eaf1b91878b6d4f1e5b52bc5cdaef231cde6ca7d9e2d0a482a30c2a537d85",
+      "sha16": "836eaf1b91878b6d",
+      "bytes": 236306,
+      "status": "PROVISIONAL \u2014 PENDING RAM SIR REVIEW",
+      "notes": "Odisha chapter document handover. Unnamed additional people."
+    }
+  ],
+  "notCopied": [
+    "WhatsApp dumps",
+    "KarmYog / OmniDEL marks",
+    "icon-512 wheat shield",
+    "YouTube thumbs",
+    "Sunrise Pure CSR stills",
+    "Gemini AI portraits",
+    "Krishan 1284\u00d71284 bangla JPEG",
+    "Historical archive PNG series (stays staged)"
+  ]
+}

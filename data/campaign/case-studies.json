@@ -1,0 +1,55 @@
+{
+  "schema": "bks.caseStudy.v1",
+  "fields": ["id", "farmerName", "location", "district", "farmingSystem", "components", "challenge", "intervention", "outcome", "sourceIds", "verificationStatus", "image", "date", "owner"],
+  "verificationStatus": ["BKS-VERIFIED", "RESEARCH-DERIVED", "PENDING", "EMPTY"],
+  "items": [
+    {
+      "id": "cs-gayeshpur-model",
+      "farmerName": null,
+      "location": "Central Research Farm, Gayeshpur",
+      "district": "Nadia",
+      "farmingSystem": "On-station IFS model, 0.66 ha (2012)",
+      "components": ["crop", "horticulture", "dairy", "vermicompost", "biogas", "fishery", "raised-sunken beds"],
+      "challenge": "Small/marginal household needs food, fodder and cash from a small holding.",
+      "intervention": "University AICRP model — not a BKS field programme.",
+      "outcome": "Published research-farm results only. Do not treat as a typical farmer income.",
+      "sourceIds": ["SRC-WB-001"],
+      "verificationStatus": "RESEARCH-DERIVED",
+      "image": null,
+      "date": "2012–2016 (published means)",
+      "owner": "BCKV / AICRP on IFS — not BKS"
+    },
+    {
+      "id": "cs-nadia-paper",
+      "farmerName": null,
+      "location": "Nadia district (study sample)",
+      "district": "Nadia",
+      "farmingSystem": "Six IFS combinations vs traditional practice",
+      "components": ["horticulture", "dairy", "fodder", "field crops"],
+      "challenge": "Compare combinations on small/marginal holdings.",
+      "intervention": "Academic evaluation, not BKS enrolment.",
+      "outcome": "Study-specific B:C and labour figures — not statewide averages, not BKS results.",
+      "sourceIds": ["SRC-WB-003"],
+      "verificationStatus": "RESEARCH-DERIVED",
+      "image": null,
+      "date": null,
+      "owner": "Indian Farming / BCKV + ICAR-IARI authors"
+    },
+    {
+      "id": "cs-bks-empty",
+      "farmerName": null,
+      "location": null,
+      "district": null,
+      "farmingSystem": null,
+      "components": [],
+      "challenge": null,
+      "intervention": null,
+      "outcome": null,
+      "sourceIds": [],
+      "verificationStatus": "EMPTY",
+      "image": null,
+      "date": null,
+      "owner": "BKS — awaiting verified member stories"
+    }
+  ]
+}

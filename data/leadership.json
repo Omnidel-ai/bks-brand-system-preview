@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "rule": "Use verified titles only. Person content is a layer, not a brand rewrite."
+  },
+  "cardAnatomy": {
+    "required": ["photo", "name", "verifiedDesignation", "scope"],
+    "optional": ["shortBio", "quote", "profileLink", "state"],
+    "prohibited": ["invented titles", "unverified statistics as biography", "AI face", "party symbols"]
+  },
+  "surfaces": {
+    "websiteHero": "Name + verified designation + one-line organisational fact. Photo may be ceremonial or portrait.",
+    "leadershipCard": "Follow cardAnatomy. Photo 4:5. Name in display font, green.",
+    "profilePage": "Person sites (Krishan, Mahacharya, Nibedita) may use person-layer visual identity. When embedded in BKS, wrap with BKS chrome (seal, field green, chapter name).",
+    "social": "Name + designation + state + seal. Do not crowd with other org logos.",
+    "appointment": "Document the fact (who appointed whom, date, place) without adding titles.",
+    "quote": "Only verified quotes. Attribute with verified name + designation.",
+    "press": "First mention: Shri Krishan Bir Chaudhary, National President, Bharatiya Krishak Samaj."
+  },
+  "people": [
+    {
+      "id": "krishan-bir-chaudhary",
+      "honorific": "Shri",
+      "name": "Krishan Bir Chaudhary",
+      "nameVariants": ["Krishan Bir Choudhary", "Krishan Bir Chowdhury", "कृष्ण बीर चौधरी", "কৃষ্ণ বীর চৌধুরী", "कृष्णबीर चौधरी"],
+      "canonicalName": "Krishan Bir Chaudhary",
+      "photo": "assets/leadership/krishan-bir-chaudhary.jpg",
+      "photoNote": "In use: WB 400×400 JPEG SHA 4213bc48d563c9ca. VERIFIED — MATCHED. Archived bangla 1284×1284 SHA 19dd2ca51bb9b88a was not substituted (PENDING which file is the official original).",
+      "designations": [
+        { "title": "National President, Bharatiya Krishak Samaj", "status": "VERIFIED", "source": "krishan-bir-chaudhary.vercel.app, bkswbengal.org, bks-orissa.vercel.app" },
+        { "title": "Member, High Level Committee on MSP, Natural Farming & Crop Diversification (Government of India)", "status": "VERIFIED", "source": "personal profile site" },
+        { "title": "Editor, Kisan Ki Awaaz", "status": "VERIFIED", "source": "personal profile site" },
+        { "title": "Executive Chairman, Bharat Krishak Samaj (Kisan Bhawan plaque, 26 Dec 1996)", "status": "ARCHIVAL — historical wording", "source": "personal profile Kisan Bhavan section" }
+      ],
+      "scope": "national",
+      "profileUrl": "https://krishan-bir-chaudhary.vercel.app/",
+      "shortBio": "President of Bharatiya Krishak Samaj. Farmer leader and agricultural policy voice. Use profile site for extended biography — do not compress unverified claims into BKS cards.",
+      "layer": "person + national BKS"
+    },
+    {
+      "id": "mahacharya-sourabh-j-sarkar",
+      "honorific": "Mahacharya",
+      "name": "Sourabh J. Sarkar",
+      "alsoKnownAs": ["Mahacharya Ji", "MahAcharya Shri Sourabh J. Sarkar"],
+      "photo": "assets/leadership/mahacharya-sourabh-j-sarkar.jpg",
+      "photoNote": "In use: WB 520×520 JPEG SHA 3704198ed912cb6d. VERIFIED — MATCHED. Gemini_Generated images on the person site are AI — do not use.",
+      "designations": [
+        { "title": "State President, West Bengal, Bharatiya Krishak Samaj", "status": "VERIFIED", "source": "bkswbengal.org; Voice of Kolkata 30 June 2026 appointment reporting" },
+        { "title": "Founder, KarmYog for the 21st Century", "status": "VERIFIED", "source": "WB leadership page; Mahacharya person site", "layer": "person — not a BKS title" }
+      ],
+      "scope": "west-bengal",
+      "appointed": { "date": "2026-06-30", "place": "New Delhi", "by": "Shri Krishan Bir Chaudhary" },
+      "quote": {
+        "text": "What we need is a Human Potential Manifestation system that is meaningful, relevant, holistic, balanced and inclusive.",
+        "status": "VERIFIED on person site / adapted on WB site",
+        "layer": "person"
+      },
+      "personSiteRepo": "Omnidel-ai/Mahacharya-ji-website",
+      "personVisual": {
+        "note": "Forest #2D4A3E, clay #B86B4B, Fraunces + Manrope belong to the person site. Do not import into BKS core."
+      },
+      "layer": "person + WB BKS"
+    },
+    {
+      "id": "nibedita-nayak-baliarsingh",
+      "honorific": "Smt.",
+      "name": "Nibedita Nayak Baliarsingh",
+      "nameVariants": ["Nibedita Nayak", "Nibedita Ji"],
+      "photo": "assets/provisional/leadership/nibedita-nayak-baliarsingh.jpg",
+      "photoStatus": "PROVISIONAL — PENDING RAM SIR REVIEW",
+      "photoNote": "Brand System card uses the Odisha 800×1000 (SHA 8fab0f7efb9dd53a) as a provisional demonstration. It is not a canonical leadership file. Joint 1600×900 remains in assets/photography/ as VERIFIED — MATCHED storytelling.",
+      "designations": [
+        { "title": "Odisha leadership featured on BKS Odisha chapter site", "status": "VERIFIED as featured person — title not published on chapter site", "source": "bks-orissa.vercel.app" },
+        { "title": "State President, Odisha — Bharatiya Krushak Samaj (Women Wing)", "status": "SOURCE-SUPPLIED on personal profile / PENDING APPROVAL for BKS artifacts", "source": "asitsarkar-crypto/nibedita-nayak-profile" }
+      ],
+      "scope": "odisha",
+      "personVisual": {
+        "note": "Instrument Serif / Manrope / #1F4F46 belong to the person site. Do not import into BKS core."
+      },
+      "layer": "person + Odisha BKS (title pending)"
+    },
+    {
+      "id": "subhasis-ghosh",
+      "honorific": "",
+      "name": "Subhasis Ghosh",
+      "nameVariants": ["সুভাশিস ঘোষ"],
+      "photo": null,
+      "photoNote": "ASSET REQUIRED — no official portrait in searched sources. Empty slot retained. Do not fabricate.",
+      "designations": [
+        { "title": "Outreach Head, Bharatiya Krishak Samaj, West Bengal", "status": "VERIFIED", "source": "bkswbengal.org/leadership" }
+      ],
+      "scope": "west-bengal",
+      "contact": { "phone": "+91 98365 80480", "source": "bkswbengal.org/leadership" },
+      "layer": "state operations"
+    },
+    {
+      "id": "reena-j-sarkar",
+      "honorific": "Smt.",
+      "name": "Reena J. Sarkar",
+      "photo": "assets/provisional/leadership/appointment-chaudhary-sourabh-reena.jpg",
+      "photoStatus": "PROVISIONAL — PENDING RAM SIR REVIEW",
+      "photoNote": "Group appointment photograph only. Solo official portrait is ASSET REQUIRED. Do not crop this frame into a fake headshot. No BKS office title is published.",
+      "designations": [],
+      "scope": "west-bengal",
+      "layer": "present in official photography — title not published"
+    }
+  ],
+  "districtMembers": [
+    { "name": "Buddhadeb Patra", "district": "Paschim Medinipur", "state": "wb", "role": "NOT PUBLISHED", "status": "VERIFIED as associated member only", "photo": "assets/provisional/members/buddhadeb-patra.jpg", "photoStatus": "PROVISIONAL — PENDING RAM SIR REVIEW" },
+    { "name": "Rajib Lochan Dey", "district": "Paschim Medinipur", "state": "wb", "role": "NOT PUBLISHED", "status": "VERIFIED as associated member only", "photo": "assets/provisional/members/rajib-lochan-dey.jpg", "photoStatus": "PROVISIONAL — PENDING RAM SIR REVIEW" },
+    { "name": "Apurba Bera", "district": "Paschim Medinipur", "state": "wb", "role": "NOT PUBLISHED", "status": "VERIFIED as associated member only", "photo": "assets/provisional/members/apurba-bera.jpg", "photoStatus": "PROVISIONAL — PENDING RAM SIR REVIEW" }
+  ],
+  "doNotInvent": [
+    "Karnataka state president",
+    "Maharashtra state president",
+    "Odisha state president title on BKS chapter artifacts until approved",
+    "Block representatives",
+    "District designations for Paschim Medinipur members"
+  ]
+}

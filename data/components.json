@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "rule": "Components inherit national tokens. States change content, not anatomy."
+  },
+  "inventory": [
+    {
+      "id": "header",
+      "purpose": "Identify BKS + chapter, provide navigation and language.",
+      "anatomy": ["seal 48px", "wordmark (BKS name)", "chapter line", "nav groups", "language control", "menu toggle <921px"],
+      "variants": ["national", "state"],
+      "states": ["default", "sticky", "open-mobile"],
+      "spacing": "min-height 72px, 0.65rem block padding",
+      "typography": "wordmark display 1.05rem field-green; chapter 0.85rem ink-mute",
+      "responsive": "Desktop nav from 921px; hamburger below.",
+      "a11y": "Skip link; aria-current on active; 48px tap targets",
+      "allowed": ["canonical seal", "chapter name", "language codes EN/HI/BN/OR"],
+      "prohibited": ["KarmYog or OmniDEL logo in header", "invented nav items"]
+    },
+    {
+      "id": "navigation",
+      "purpose": "Group IA without flattening state-specific pages into every chapter.",
+      "anatomy": ["optional group label", "links"],
+      "variants": ["desktop groups", "mobile stacked"],
+      "states": ["default", "current", "hover"],
+      "prohibited": ["Different IA per language"]
+    },
+    {
+      "id": "language-selector",
+      "purpose": "Switch content language without switching brand.",
+      "anatomy": ["segmented control or native select labelled Language"],
+      "variants": ["pills (WB)", "select (Odisha)"],
+      "canonicalGoingForward": "pills when 2–3 languages; select when 4+",
+      "states": ["unselected", "pressed=true"],
+      "a11y": "aria-pressed or native label; do not use flags"
+    },
+    {
+      "id": "hero",
+      "purpose": "State the chapter promise on a field-green photographic ground.",
+      "anatomy": ["kicker", "h1", "lede", "primary CTA", "secondary CTA", "optional caption"],
+      "variants": ["photo overlay", "plain cream (inner pages)"],
+      "responsive": "Stack CTAs; keep type in left safe area; do not crop faces at overlay edge",
+      "prohibited": ["Stock farmers unrelated to BKS", "AI leaders"]
+    },
+    {
+      "id": "section-heading",
+      "purpose": "Introduce a band of content.",
+      "anatomy": ["optional kicker", "h2 display green", "deck ink-soft"]
+    },
+    {
+      "id": "cta",
+      "purpose": "One next step.",
+      "anatomy": ["label", "optional icon"],
+      "variants": ["gold pill", "secondary outline", "text link"]
+    },
+    {
+      "id": "button",
+      "purpose": "Actions.",
+      "variants": ["primary gold", "secondary", "ghost on green"],
+      "states": ["default", "hover", "focus-visible", "disabled"],
+      "a11y": "Do not use white text on gold. Ink on gold."
+    },
+    {
+      "id": "card",
+      "purpose": "Generic tile for IA hubs.",
+      "anatomy": ["title", "body", "text link"],
+      "hover": "lift 2px + shadow-md"
+    },
+    {
+      "id": "leadership-card",
+      "purpose": "Person + verified designation.",
+      "anatomy": ["photo", "name", "designation", "scope", "optional bio", "optional link"],
+      "responsive": "1 column below 921px; photo full width 220px tall"
+    },
+    {
+      "id": "profile-card",
+      "purpose": "Shorter person chip for lists.",
+      "anatomy": ["name", "role if verified", "district"]
+    },
+    {
+      "id": "presence-card",
+      "purpose": "State / district status.",
+      "anatomy": ["place name", "status badge", "summary"]
+    },
+    {
+      "id": "district-card",
+      "purpose": "District in presence panel.",
+      "anatomy": ["official name + i18n", "badge active|indicated|upcoming", "members or empty state"]
+    },
+    {
+      "id": "block-card",
+      "purpose": "Block level when data exists.",
+      "anatomy": ["block name", "parent district", "empty state default"],
+      "note": "No verified block names in current sources."
+    },
+    {
+      "id": "media-card",
+      "purpose": "Press / interview / document.",
+      "anatomy": ["source", "title", "date if verified", "link"],
+      "prohibited": ["Unsourced clippings presented as official"]
+    },
+    {
+      "id": "gallery",
+      "purpose": "Approved photographs with captions.",
+      "anatomy": ["image 4:3", "caption"],
+      "prohibited": "Random unrelated agriculture stock"
+    },
+    {
+      "id": "quote",
+      "purpose": "Verified voice.",
+      "anatomy": ["quote", "name", "designation"]
+    },
+    {
+      "id": "stat-block",
+      "purpose": "Only verified numbers.",
+      "prohibited": "Do not use until a verified statistic is supplied. Nibedita person-site numbers are person-layer, not BKS stats."
+    },
+    {
+      "id": "timeline",
+      "purpose": "Appointments and verified organisational events.",
+      "example": "30 June 2026 — WB State President appointment, New Delhi"
+    },
+    {
+      "id": "breadcrumb",
+      "purpose": "National / State / District / Block",
+      "anatomy": ["links + current page"]
+    },
+    {
+      "id": "footer",
+      "purpose": "Close the page with BKS identity.",
+      "anatomy": ["chapter name", "optional quote", "links", "not a second hero"],
+      "background": "field-green"
+    },
+    {
+      "id": "social-links",
+      "purpose": "Official handles only.",
+      "status": "UNVERIFIED — no official BKS social handles confirmed in sources. Do not invent."
+    },
+    {
+      "id": "image-frame",
+      "purpose": "Consistent radius and caption.",
+      "radius": "16px"
+    },
+    {
+      "id": "announcement",
+      "purpose": "Appointments and notices.",
+      "anatomy": ["kicker", "title", "date", "body", "CTA"]
+    },
+    {
+      "id": "badge",
+      "purpose": "Presence and document status.",
+      "variants": ["active green", "indicated gold-tint", "upcoming sunk", "pending", "verified"]
+    },
+    {
+      "id": "modal",
+      "purpose": "Language help, image zoom, confirmations.",
+      "a11y": "focus trap, Esc, labelled"
+    },
+    {
+      "id": "form",
+      "purpose": "Apply / contact.",
+      "rule": "Do not collect more than needed. Formal roles published only after verification."
+    },
+    {
+      "id": "table",
+      "purpose": "District lists, token tables.",
+      "a11y": "caption, th scope"
+    },
+    {
+      "id": "empty-state",
+      "purpose": "Honest absence of data.",
+      "copyKey": "presenceModel.emptyCopy"
+    },
+    {
+      "id": "mode-switcher",
+      "purpose": "Switch Brand system vs Campaign 2026 without 15 extra nav items.",
+      "anatomy": ["two pill buttons", "aria-selected"],
+      "cannotChange": ["core tokens"]
+    },
+    {
+      "id": "campaign-hero",
+      "purpose": "State the campaign idea on field-green photographic ground.",
+      "anatomy": ["seasonal kicker", "h1", "lede", "primary gold CTA", "ghost CTA", "caption"],
+      "rule": "Existing overlay tokens. No new palette. No AI in the headline."
+    },
+    {
+      "id": "journey-steps",
+      "purpose": "Numbered farmer or donor path.",
+      "anatomy": ["index mark", "title", "plain language"]
+    },
+    {
+      "id": "proposed-stat",
+      "purpose": "Frozen concept figures with status badge.",
+      "rule": "Never omit PROPOSED / PENDING / VERIFIED label on campaign numbers."
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "system": "BKS Master Brand System",
+    "version": "1.0.0",
+    "status": "DRAFT — PENDING APPROVAL",
+    "date": "2026-08-14",
+    "owner": "PENDING CONFIRMATION",
+    "stewardDigital": "SOURCE-SUPPLIED: Ram Sir instructed this offline source-of-truth before OmniSocial",
+    "legalName": {
+      "canonical": "Bharatiya Krishak Samaj",
+      "abbreviation": "BKS",
+      "hindi": "भारतीय कृषक समाज",
+      "bengali": "ভারতীয় কৃষক সমাজ",
+      "odia": "PENDING APPROVAL",
+      "kannada": "PENDING APPROVAL",
+      "marathi": "PENDING APPROVAL"
+    }
+  },
+  "essence": {
+    "statement": "Farmer dignity, self-reliant agriculture and practical knowledge — for the annadata, in the language of the field.",
+    "source": "BKS-VOICE-001",
+    "confidence": "High — repeated across WB and Odisha chapter sites",
+    "not": "A political party brand. A lifestyle farm brand. A KarmYog / OmniDEL product brand."
+  },
+  "mission": {
+    "verifiedPhrases": [
+      "Farmer dignity",
+      "Self-reliant agriculture",
+      "Practical knowledge",
+      "Seed sovereignty",
+      "Fair price / MSP as a farmer right",
+      "Just agri-policy"
+    ],
+    "source": "BKS-VOICE-001 / BKS-LEAD-001",
+    "doNotInventHistory": true,
+    "foundingDate": "UNVERIFIED for Bharatiya Krishak Samaj as a distinct legal entity in this system. Do not copy 3 April 1955 from bks.org.in without approval."
+  },
+  "positioning": {
+    "who": "A national farmer organisation with state chapters that work in local languages and districts.",
+    "for": "The annadata — cultivators, partners, journalists, and institutions that must speak with one BKS voice.",
+    "againstConfusion": "This system governs Bharatiya Krishak Samaj as used on bkswbengal.org, bks-orissa.vercel.app, and Krishan Bir Chaudhary's presidential profile. It does not govern Bharat Krishak Samaj at bks.org.in."
+  },
+  "personality": {
+    "traits": ["Authoritative", "Field-rooted", "Calm", "Institutional", "Farmer-centric", "Multilingual", "Verification-first"],
+    "not": ["Flashy", "Partisan campaigning", "Startup SaaS", "Celebrity fandom", "AI-generated people replacing leaders"]
+  },
+  "principles": [
+    { "id": "P1", "name": "One national brand", "rule": "State chapters are regional expressions of BKS, not separate brands." },
+    { "id": "P2", "name": "Verification first", "rule": "Do not invent titles, representatives, statistics, programmes, URLs or history." },
+    { "id": "P3", "name": "Logo is sacred", "rule": "Do not redraw, recolour, or replace the seal. Do not add state names inside the seal without approval." },
+    { "id": "P4", "name": "Language is a content layer", "rule": "Changing language must not change layout, colour, or logo." },
+    { "id": "P5", "name": "Person is a layer", "rule": "Krishan Ji, Mahacharya Ji, Nibedita Ji have person identity that must not overwrite BKS core." },
+    { "id": "P6", "name": "Empty is honest", "rule": "Unverified districts, blocks and roles show empty states. Never fill with placeholders that look official." },
+    { "id": "P7", "name": "OmniSocial consumes rules", "rule": "AI may not invent brand. If a token or title is missing, output PENDING — do not guess." }
+  ],
+  "architecture": {
+    "organisational": ["National", "State chapter", "District", "Block", "Local / campaign / event"],
+    "identityLayers": [
+      { "layer": "core", "owns": ["legal name", "logo seal", "digital palette", "type system", "component language", "voice"], "mutableByState": false },
+      { "layer": "regional", "owns": ["language pack", "local photography", "local agriculture context", "district/block data", "state leadership"], "mutableByState": true },
+      { "layer": "person", "owns": ["portrait", "verified designation", "short bio", "optional quote", "optional profile URL"], "mutableByState": false, "note": "Person layer is attached, not redesigned per state." },
+      { "layer": "campaign", "owns": ["campaign tag", "event name", "date", "local CTA"], "mutableByState": true, "cannotChange": ["logo", "core colours", "titles"] }
+    ]
+  },
+  "conflicts": [
+    {
+      "id": "CONF-NAME-001",
+      "topic": "Bharatiya Krishak Samaj vs Bharat Krishak Samaj",
+      "detail": "Public web contains both names. Krishan Ji's profile documents historical Kisan Bhawan plaque as Bharat Krishak Samaj / Executive Chairman, while current digital chapter sites use Bharatiya Krishak Samaj / National President.",
+      "decision": "This system uses Bharatiya Krishak Samaj for current digital brand. Historical plaque wording is preserved as archival fact, not as the live wordmark.",
+      "approval": "PENDING — Ram Sir"
+    },
+    {
+      "id": "CONF-SPELL-001",
+      "topic": "Chaudhary vs Choudhary vs Chowdhury vs चौधरी",
+      "detail": "Personal profile and WB English sources: Krishan Bir Chaudhary. Odisha chapter site: Krishan Bir Choudhary. WB Bengali: কৃষ্ণ বীর চৌধুরী. Hindi press sometimes कृष्णवीर / कृष्णबीर. Ram Sir visual-asset instruction 14 Aug 2026 wrote Krishan Bir Chowdhury.",
+      "decision": "Canonical Latin spelling for this system remains Krishan Bir Chaudhary (from his own profile site). Odisha Choudhary and Ram Sir Chowdhury are recorded variants. Do not silently pick a spelling.",
+      "approval": "PENDING — Ram Sir / National President office"
+    },
+    {
+      "id": "CONF-TITLE-PRES-001",
+      "topic": "President vs National President",
+      "detail": "Live chapter sites and this system's leadership.json: National President, Bharatiya Krishak Samaj. GitHub description of asitsarkar-crypto/krishan-bir-chaudhary and Ram Sir visual-asset instruction 14 Aug 2026: President, Bharatiya Krishak Samaj.",
+      "decision": "Printed BKS cards keep National President until this conflict is closed. Do not mix both titles on one artifact.",
+      "approval": "PENDING — Ram Sir"
+    },
+    {
+      "id": "CONF-COLOR-001",
+      "topic": "Logo green+blue vs digital green+gold",
+      "detail": "The seal uses forest green + royal blue + cream. Production websites use field green + paddy gold + terracotta.",
+      "decision": "Keep both. Logo pigments are logo-only. Digital UI follows WB production tokens until a unified palette is approved. Do not recolour the logo to gold. Do not replace website gold with logo blue without approval.",
+      "approval": "PENDING — Ram Sir"
+    },
+    {
+      "id": "CONF-TITLE-001",
+      "topic": "Nibedita Ji BKS designation",
+      "detail": "Odisha chapter site features Smt. Nibedita Nayak Baliarsingh without publishing a BKS office title. Personal profile lists 'State President, Odisha — Bharatiya Krushak Samaj (Women Wing)' and uses Krushak spelling.",
+      "decision": "On BKS artifacts, do not print a BKS title for Nibedita Ji until approved. Person profile may carry her wider public roles as person-layer content.",
+      "approval": "PENDING — Ram Sir / Odisha chapter"
+    },
+    {
+      "id": "CONF-HONORIFIC-001",
+      "topic": "Mahacharya / MahAcharya / Mahachraya / Mahachajee",
+      "detail": "WB site: Mahacharya / মহাচার্য. Person site: MahAcharya. Brief used Mahachraya / Mahachajee.",
+      "decision": "Canonical in this system: Mahacharya (English) / মহাচার্য (Bengali). MahAcharya is a person-site stylisation. Mahachajee is UNVERIFIED as official spelling.",
+      "approval": "PENDING — Ram Sir"
+    },
+    {
+      "id": "CONF-CAMPAIGN-001",
+      "topic": "5,000 farmers / ₹1 lakh seed-funding concept",
+      "detail": "Ram Sir discussion sketch: ~295 constituencies × ~15 people ≈ ~5,000 farmers; ₹1 lakh seed funding per farmer. ECI verifies 294 ACs, so 294 × 15 = 4,410. Arithmetic of a discussion, not a funded programme.",
+      "decision": "Show as PROPOSED / PENDING APPROVAL. Never as government scheme or live disbursement.",
+      "approval": "PENDING — Ram Sir"
+    },
+    {
+      "id": "CONF-CONST-001",
+      "topic": "295 vs 294 assembly constituencies",
+      "detail": "Discussion used approximately 295. ECI Press Note 15 March 2026 lists West Bengal total ACs as 294.",
+      "decision": "Canonical civic figure in this system: 294. Keep 295 labelled as discussion approximation.",
+      "approval": "PENDING — Ram Sir (whether mobilisation unit is AC, block, or district)"
+    },
+    {
+      "id": "CONF-PUJA-001",
+      "topic": "Durga Puja 2026 as campaign season vs festival brand",
+      "detail": "Puja is a gathering context for Krishak Samaj, not a new visual identity.",
+      "decision": "Optional seasonal kicker only. No new palette, no invented pandal claims.",
+      "approval": "PENDING — Ram Sir"
+    }
+  ],
+  "voice": {
+    "official": "Measured, respectful, institutional. Prefer short sentences. Name the farmer as annadata where the source does.",
+    "farmerFacing": "Practical, local-language first, no jargon that has not been explained.",
+    "leadership": "Use verified designation only. Honorifics already in source (Ji, Shri, Smt., Mahacharya) may be reused. Do not add new honorifics.",
+    "social": "One idea per creative. Headline names the farmer benefit or the organisational fact. No invented statistics.",
+    "do": [
+      "Say Bharatiya Krishak Samaj in full on first mention, then BKS.",
+      "Name the state chapter after the national name: Bharatiya Krishak Samaj, West Bengal.",
+      "Mark unverified facts as unverified.",
+      "Use empty states instead of dummy names."
+    ],
+    "dont": [
+      "Do not claim 1955 founding unless approved for this legal entity.",
+      "Do not use bks.org.in copy, colours, or leadership names (Ajay Vir Jakhar, T. Nanda Kumar) as this BKS.",
+      "Do not write partisan campaign copy in BKS voice.",
+      "Do not generate AI faces for real leaders.",
+      "Do not put OmniDEL, KarmYog, or Vatika logos in place of the BKS seal on BKS artifacts."
+    ],
+    "examples": {
+      "do": "Bharatiya Krishak Samaj, Odisha — farmer dignity, self-reliant agriculture and practical knowledge.",
+      "dont": "India's largest and oldest farmer organisation, founded 1955, now launching in every district. (unverified mix of entities and claims)"
+    }
+  },
+  "logo": {
+    "canonical": {
+      "id": "logo-seal-hi",
+      "name": "BKS Seal — Hindi / Devanagari",
+      "classification": "CANONICAL",
+      "file": "assets/logos/bks-logo.png",
+      "format": "PNG",
+      "dimensions": "1024×1024",
+      "source": "Supplied master PNG, copied to assets/logos/bks-logo.png",
+      "usage": ["national", "state header", "social corner", "print", "document cover"],
+      "background": "Works on cream, white, field-green, and photography with a light clear space. Do not place on busy mid-tones without a cream disc.",
+      "clearSpace": "Minimum clear space = 12% of logo width on all sides.",
+      "minSize": { "print": "18mm diameter", "digital": "48px", "favIcon": "Use the inner disc cropped only if approved; default is full seal at 32px+" },
+      "placement": ["top-left in headers", "top-right or top-left on social", "centre on certificates PENDING APPROVAL"],
+      "prohibited": [
+        "Do not recolour green or blue in the seal",
+        "Do not add drop shadows, bevels, or glows",
+        "Do not place other logos inside the seal",
+        "Do not stretch, rotate, or crop through the farmer",
+        "Do not replace Devanagari with English inside the seal without an approved variant",
+        "Do not use KarmYog, OmniDEL, or state emblems as a substitute"
+      ]
+    },
+    "approvedVariant": {
+      "id": "logo-unit-wb",
+      "name": "BKS logo unit used on WB / Odisha digital headers",
+      "classification": "APPROVED VARIANT — same seal, production crop/export",
+      "file": "assets/logos/bks-logo-unit.png",
+      "source": "asitsarkar-crypto/bks-west-bengal-website public/assets/bks-logo-unit.png",
+      "usage": "Website header 48×48 CSS box, object-fit contain"
+    },
+    "missing": [
+      { "id": "logo-en", "status": "UNVERIFIED — no English-language seal found" },
+      { "id": "logo-bn", "status": "UNVERIFIED — no Bengali-lettered seal found" },
+      { "id": "logo-or", "status": "UNVERIFIED — no Odia-lettered seal found" },
+      { "id": "logo-kn", "status": "UNVERIFIED" },
+      { "id": "logo-mr", "status": "UNVERIFIED" },
+      { "id": "logo-mono", "status": "UNVERIFIED — no official mono / reverse lockup found" },
+      { "id": "logo-horizontal-wordmark", "status": "UNVERIFIED — digital sites pair seal + typeset name, not a drawn wordmark" }
+    ]
+  },
+  "photography": {
+    "principles": [
+      "Real people only. No AI-generated replacements for BKS leaders.",
+      "Do not alter identity (age, skin, clothing that changes role, extra people).",
+      "Captions must name people only when verified.",
+      "Leadership portraits: face-first, respectful, uncluttered background preferred.",
+      "Field photography: farmer dignity — not poverty spectacle.",
+      "Hero overlays: field-green gradient already specified; keep type in the safe area (left 55% on desktop)."
+    ],
+    "ratios": {
+      "portraitLeadership": "4:5 or 160×180 site card",
+      "hero": "16:9 crop with focal point on faces / ceremony",
+      "gallery": "4:3",
+      "socialSquare": "1:1",
+      "socialPortrait": "4:5",
+      "story": "9:16"
+    },
+    "inventory": [
+      { "file": "assets/leadership/krishan-bir-chaudhary.jpg", "subject": "Shri Krishan Bir Chaudhary", "source": "WB website public/assets" },
+      { "file": "assets/leadership/mahacharya-sourabh-j-sarkar.jpg", "subject": "Mahacharya Sourabh J. Sarkar", "source": "WB website public/assets" },
+      { "file": "assets/photography/krishan-nibedita-odisha.jpg", "subject": "National President with Smt. Nibedita Nayak Baliarsingh", "source": "WB website public/assets (also used on Odisha chapter)" }
+    ]
+  },
+  "iconography": {
+    "status": "PENDING — no official BKS icon set found",
+    "rule": "Do not invent a cute farm icon family. Until approved, use simple geometric UI marks and the seal."
+  },
+  "illustration": {
+    "status": "The farmer+map inside the seal is the only canonical illustration.",
+    "rule": "Do not create a parallel mascot. Do not restyle the plough farmer."
+  }
+}

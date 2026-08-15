@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "system": "BKS Master Brand System",
+    "collection": "Integrated farming + West Bengal institutional sources",
+    "accessDate": "2026-08-14",
+    "rule": "Every factual claim in campaign knowledge copy must cite a source ID. Uncited numbers are forbidden.",
+    "status": "VERIFIED sources for knowledge. Campaign finance figures are NOT in this file as verified programmes."
+  },
+  "sources": [
+    {
+      "id": "SRC-IFS-001",
+      "title": "From concept to practice (ICAR-IARI IFS model, 1 ha irrigated)",
+      "organisation": "ICAR / Indian Agricultural Research Institute; Indian Farming (epubs.icar.org.in)",
+      "url": "https://epubs.icar.org.in/index.php/IndFarm/article/download/156188/62907/493524",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "IFS definition and national model components",
+      "claimSupported": "IFS integrates crop, livestock, aquaculture, poultry, apiary, agroforestry, composting, biogas and dairy; waste of one component becomes input for another. ICAR-IARI 1 ha irrigated model lists nine components.",
+      "credibility": "HIGH — ICAR institutional publication"
+    },
+    {
+      "id": "SRC-IFS-002",
+      "title": "Integrated farming system in India: Current status, scope and future prospects in changing agricultural scenario",
+      "organisation": "Indian Journal of Agricultural Sciences / ICAR",
+      "url": "https://doi.org/10.56093/ijas.v88i11.84880",
+      "date": "2018-11",
+      "accessDate": "2026-08-14",
+      "topic": "IFS concept — no waste, only misplaced resource",
+      "claimSupported": "IFS is a resource-saving combination of enterprises (crop, livestock, poultry, fish, trees) especially for small and marginal farms; waste is treated as a misplaced resource.",
+      "credibility": "HIGH — peer-reviewed ICAR journal"
+    },
+    {
+      "id": "SRC-IFS-003",
+      "title": "Integrated Farming Systems; Current Status, Scope and Future Prospects under Indian Perspective",
+      "organisation": "International Journal of Current Microbiology and Applied Sciences",
+      "url": "https://doi.org/10.20546/ijcmas.2022.1109.003",
+      "date": "2022",
+      "accessDate": "2026-08-14",
+      "topic": "Crop + livestock prevalence; AICRP on IFS",
+      "claimSupported": "Crop + livestock is the predominant Indian farming system (authors cite ~84% of farm households). AICRP on IFS addresses small resource-poor farmers.",
+      "credibility": "MEDIUM-HIGH — peer-reviewed review citing AICRP"
+    },
+    {
+      "id": "SRC-IFS-004",
+      "title": "The integrated farming system is an environmentally friendly and cost-effective approach… A comprehensive review",
+      "organisation": "Food and Energy Security (Wiley)",
+      "url": "https://doi.org/10.1002/fes3.534",
+      "date": "2023",
+      "accessDate": "2026-08-14",
+      "topic": "IFS components and climate resilience",
+      "claimSupported": "IFS components may include field crops, horticulture, agroforestry, mushroom, sericulture, poultry, duckery, vermiculture, dairy, apiary and aquaculture. Characterisation of Indian systems cites crop+livestock as majority.",
+      "credibility": "HIGH — peer-reviewed review"
+    },
+    {
+      "id": "SRC-WB-001",
+      "title": "AICRP on Integrated Farming System",
+      "organisation": "Bidhan Chandra Krishi Viswavidyalaya (BCKV), West Bengal",
+      "url": "https://bckv.edu.in/index.php/en/aicrp-on-integrated-farming-system-en",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "West Bengal IFS models, small/marginal share, Gayeshpur 0.66 ha model",
+      "claimSupported": "BCKV states small and marginal farmers account for about 96% of farmers in West Bengal. On-station 0.66 ha model (2012, Gayeshpur): crop 0.43 ha, horticulture 0.11 ha, dairy/vermicompost/biogas 0.03 ha, fishery 0.09 ha. Raised-sunken beds for low-lying Gangetic plains. On-farm coastal saline work in South 24 Parganas. Crop+dairy+poultry+fishery+goatery recorded highest net income among reported on-farm systems after intervention.",
+      "credibility": "HIGH — state agricultural university / AICRP page"
+    },
+    {
+      "id": "SRC-WB-002",
+      "title": "Farming System — technology development",
+      "organisation": "Bidhan Chandra Krishi Viswavidyalaya",
+      "url": "https://www.bckv.edu.in/index.php/en/technology-development-farming-system-en",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "On-farm Kakdwip / coastal modules",
+      "claimSupported": "On-farm evaluation of crop+fishery and crop+dairy+poultry modules on small holdings in coastal West Bengal; IFS model agriculture+dairy+horticulture+biogas+vermicompost+fishery in 0.66 ha.",
+      "credibility": "HIGH — SAU technology page"
+    },
+    {
+      "id": "SRC-WB-003",
+      "title": "Case studies on successful integrated farming systems in West Bengal: Lessons for small farmers",
+      "organisation": "Indian Farming; BCKV + ICAR-IARI authors",
+      "url": "https://epubs.icar.org.in/index.php/IndFarm/article/view/156281",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "Nadia district IFS case comparison",
+      "claimSupported": "Six IFS models vs traditional system in Nadia. Reported B:C 1.21–2.72. Horticulture (fruits and flowers) + dairy reported as strongest B:C (2.72) in that study. Agriculture+fodder+horticulture+dairy reported highest employment (632 mandays/ha/annum) in that study.",
+      "credibility": "HIGH — ICAR Indian Farming; figures are study-specific, not statewide averages"
+    },
+    {
+      "id": "SRC-WB-004",
+      "title": "Integrated Farming System — progressive farmer example (Sahadeb Basak, Nadia)",
+      "organisation": "Bidhan Chandra Krishi Viswavidyalaya / Nadia KVK context",
+      "url": "https://www.bckv.edu.in/index.php/en/integrated-farming-system-en",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "Documented farm example, not a BKS member claim",
+      "claimSupported": "Public university page documents a 3.0 ha IFS example in Shantipur block, Nadia: field crops, horticulture, dairy, duckery, fishery, mushroom. This is an institutional case study — not a BKS farmer story unless later verified as a BKS member.",
+      "credibility": "HIGH as university documentation; do not present as BKS-owned story"
+    },
+    {
+      "id": "SRC-WB-005",
+      "title": "Nadia Krishi Vigyan Kendra",
+      "organisation": "Nadia KVK under BCKV, ICAR-sponsored",
+      "url": "https://nadiakvk.in/",
+      "date": "Established 2004-02-05",
+      "accessDate": "2026-08-14",
+      "topic": "KVK as knowledge window; prevailing systems in Nadia",
+      "claimSupported": "Agriculture/horticulture-based, fish-based and livestock-based farming systems prevail in Nadia (New Alluvial zone). KVKs are the public extension window BKS knowledge content should point toward, not replace.",
+      "credibility": "HIGH — ICAR KVK"
+    },
+    {
+      "id": "SRC-AQ-001",
+      "title": "Results of management experiments implemented in rice fish systems in West Bengal",
+      "organisation": "ICAR-CIFRI Barrackpore with GoWB Departments of Fisheries and Agriculture; WorldFish; MRAG; DFID FMSP",
+      "url": "https://assets.publishing.service.gov.uk/media/57a08c7e40f0b6497400125c/R8292y.pdf",
+      "date": "2004-06 to 2005-05",
+      "accessDate": "2026-08-14",
+      "topic": "Community-based fish culture in seasonally flooded rice fields",
+      "claimSupported": "Rice-fish systems in West Bengal have been the subject of institutional adaptive-learning research involving CIFRI and state departments.",
+      "credibility": "HIGH — ICAR + state departments project report"
+    },
+    {
+      "id": "SRC-AQ-002",
+      "title": "ICAR-CIFRI backyard pond fish culture, South 24 Parganas",
+      "organisation": "ICAR-Central Inland Fisheries Research Institute",
+      "url": "http://www.cifri.res.in/art916.html",
+      "date": "2025-08-23",
+      "accessDate": "2026-08-14",
+      "topic": "Backyard pond aquaculture and women participation",
+      "claimSupported": "CIFRI documents backyard pond culture as livelihood and nutrition in South 24 Parganas, including programmes with women participants. Do not reuse beneficiary quotes as BKS testimonials.",
+      "credibility": "HIGH — ICAR institute"
+    },
+    {
+      "id": "SRC-AQ-003",
+      "title": "ICAR-CIFRI SBI-funded CSR initiative, Sundarbans backyard ponds",
+      "organisation": "ICAR / ICAR-CIFRI",
+      "url": "http://www.icar.org.in/en/icar-cifris-sbi-funded-csr-initiative-triples-fish-production-transforms-livelihoods-and-boosts",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "Climate-resilient backyard aquaculture, Sundarbans",
+      "claimSupported": "Institutional report of a site-specific CSR project at Haldarpara, Basanti Block. Site-specific production figures must not be generalised as statewide IFS averages or as BKS results.",
+      "credibility": "HIGH as ICAR report of one project; LOW if used as a BKS impact claim"
+    },
+    {
+      "id": "SRC-GOV-001",
+      "title": "Department of Agriculture, Government of West Bengal",
+      "organisation": "Government of West Bengal",
+      "url": "https://wb.gov.in/departments-details.aspx?id=D170907140022669",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "State agriculture vision; allied departments; Matir Katha",
+      "claimSupported": "State agriculture works with Animal Resources, Fisheries, Agricultural Marketing, Horticulture, Cooperation and others. ICT extension portal MATIR KATHA is the official crop-solution channel. BKS must not impersonate this portal.",
+      "credibility": "HIGH — state government"
+    },
+    {
+      "id": "SRC-GOV-002",
+      "title": "Promotion of Integrated Farming Cluster — Anandadhara / WBSRLM",
+      "organisation": "West Bengal State Rural Livelihoods Mission",
+      "url": "https://anandadhara.wb.gov.in/index.php/themes/farm",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "Integrated farming clusters; SHG farm livelihoods; women cadres",
+      "claimSupported": "WBSRLM describes Integrated Farming Clusters covering adjoining villages and multiple farm/non-farm livelihoods (crop, dairy, small ruminants, poultry, duckery, fishery, bee keeping, mushroom) with waste recycling. Community cadres include Progressive Mahila Kisan / Prani Mitra. This is a government livelihoods architecture — not a BKS programme.",
+      "credibility": "HIGH — state mission"
+    },
+    {
+      "id": "SRC-GOV-003",
+      "title": "Matir Shristi",
+      "organisation": "Government of West Bengal",
+      "url": "https://matirshristi.wb.gov.in/Home2.aspx",
+      "date": "Launched May 2020",
+      "accessDate": "2026-08-14",
+      "topic": "Fallow land, irrigation, FPO pathway in Paschimanchal",
+      "claimSupported": "Programme organises land owners, then matures groups toward FPOs, combining agriculture, horticulture, pisciculture and animal resources on fallow/mono-cropped land in six Paschimanchal districts. Not a BKS scheme.",
+      "credibility": "HIGH — state programme site"
+    },
+    {
+      "id": "SRC-FPO-001",
+      "title": "A study on the growth, status and distribution of farmer producer organisations in West Bengal",
+      "organisation": "The Pharma Innovation Journal (research paper on WB FPOs)",
+      "url": "https://doi.org/10.22271/tpi.2021.v10.i12su.9760",
+      "date": "2021",
+      "accessDate": "2026-08-14",
+      "topic": "FPO counts under NABARD and SFAC in West Bengal (as of that study)",
+      "claimSupported": "Study (2021) reported 151 FPOs under NABARD and 89 under SFAC in West Bengal at time of writing, and cites GoI 10,000 FPO scheme. Treat counts as time-stamped research, not current official census.",
+      "credibility": "MEDIUM — academic study; numbers dated"
+    },
+    {
+      "id": "SRC-FPO-002",
+      "title": "NABARD priority sector lending target for Bengal FY24 (quoting NABARD WB)",
+      "organisation": "NABARD (as reported); Krishi Jagran",
+      "url": "https://krishijagran.com/news/nabard-sets-priority-sector-lending-target-of-rs-270-lakh-crore-for-bengal-in-fy24/",
+      "date": "2023-01-19",
+      "accessDate": "2026-08-14",
+      "topic": "Small-holding farmers; FPO aggregation; post-harvest and market gaps",
+      "claimSupported": "Report attributes to NABARD WB that small-holding farmers are about 96% of the farming community in West Bengal and face low investment, low productivity, insufficient post-harvest facilities and weak market orientation; FPOs proposed to aggregate produce.",
+      "credibility": "MEDIUM-HIGH — NABARD remarks via trade press; corroborates BCKV 96% statement"
+    },
+    {
+      "id": "SRC-FPO-003",
+      "title": "Factors Contributing to the Stability of the Farmer Producer Organisations: A Study in West Bengal",
+      "organisation": "Indian Journal of Extension Education",
+      "url": "https://doi.org/10.48165/ijee.2022.58218",
+      "date": "2022",
+      "accessDate": "2026-08-14",
+      "topic": "FPO stability; long marketing chain",
+      "claimSupported": "WB study of FPCs in Birbhum, Murshidabad, Purba Bardhaman and Nadia. FPOs framed as a response to non-transparent intermediary chains. Not an endorsement of any BKS funding vehicle.",
+      "credibility": "HIGH — peer-reviewed extension journal"
+    },
+    {
+      "id": "SRC-TOUR-001",
+      "title": "West Bengal Homestay Tourism Policy, 2022",
+      "organisation": "Government of West Bengal (as published via WBXPress / official policy text)",
+      "url": "https://wbxpress.com/west-bengal-homestay-tourism-policy-2022/",
+      "date": "2022",
+      "accessDate": "2026-08-14",
+      "topic": "Homestay / rural tourism; organic farming dovetailed with tourism packages",
+      "claimSupported": "State homestay policy encourages rural/eco/cultural tourism and mentions dovetailing organic farming with tourism packages. There is no evidence of a single dedicated ‘Agro-tourism Policy’ named as such. Agro-tourism is therefore an ecosystem possibility, not a BKS product.",
+      "credibility": "HIGH as policy text reproduction; confirm against gazette if used in legal copy"
+    },
+    {
+      "id": "SRC-TOUR-002",
+      "title": "West Bengal Tourism Policy excerpt — eco-village and horticulture tourism",
+      "organisation": "Government of West Bengal (SARTHAC notice file)",
+      "url": "https://sarthac.gov.in/View-Notice-File?file_id=3549",
+      "date": null,
+      "accessDate": "2026-08-14",
+      "topic": "Eco-village, horticulture tourism, product-based farm visits",
+      "claimSupported": "State tourism policy language includes eco-villages, mango/litchi/pineapple/tea/jute tourism and horticulture farm experiences. Use as evidence that rural economic activity beyond crop is recognised by the state — not as a BKS offering.",
+      "credibility": "HIGH — government policy file"
+    },
+    {
+      "id": "SRC-CENSUS-001",
+      "title": "Agriculture Census 2015-16 (All India report excerpt)",
+      "organisation": "Government of India, Agriculture Census",
+      "url": "https://www.thehinducentre.com/the-arena/current-issues/article28682480.ece/binary/T1_ac_2015_16.pdf",
+      "date": "2015-16 (released 2018)",
+      "accessDate": "2026-08-14",
+      "topic": "National small and marginal holdings; WB operational holdings count",
+      "claimSupported": "All-India small+marginal holdings (0–2 ha) were 86.21% of holdings in 2015-16. West Bengal had 7.24 million operational holdings. Do not cite 86.21% as the West Bengal figure.",
+      "credibility": "HIGH — official census"
+    },
+    {
+      "id": "SRC-ECI-001",
+      "title": "Press Note: General Election to the Legislative Assemblies of Assam, Kerala, Tamil Nadu, West Bengal and Puducherry, 2026",
+      "organisation": "Election Commission of India",
+      "url": "https://ceopuducherry.py.gov.in/admin/pressrelease/ECI_PressNote_15_03_2026.pdf",
+      "date": "2026-03-15",
+      "accessDate": "2026-08-14",
+      "topic": "West Bengal assembly constituency count",
+      "claimSupported": "West Bengal total number of Assembly Constituencies = 294 (68 SC, 16 ST) as determined by the Delimitation Order.",
+      "credibility": "HIGH — ECI press note. Campaign discussion used ‘approximately 295’; system must show 294 as verified and 295 as approximation.",
+      "note": "Do not import party-wise election results into any BKS artifact."
+    },
+    {
+      "id": "SRC-ECI-002",
+      "title": "ECI assembly election results index — West Bengal",
+      "organisation": "Election Commission of India",
+      "url": "https://results.eci.gov.in/ResultAcGenMay2026/partywiseresult-S25.htm",
+      "date": "2026",
+      "accessDate": "2026-08-14",
+      "topic": "Confirms Total AC : 294",
+      "claimSupported": "Page heading states West Bengal (Total AC : 294).",
+      "credibility": "HIGH — ECI results site. Use only the constituency count, never party tallies, on BKS properties."
+    },
+    {
+      "id": "SRC-BKS-001",
+      "title": "Ram Badrinathan discussion — campaign concept (internal direction)",
+      "organisation": "BKS digital architecture direction (not a government programme)",
+      "url": null,
+      "date": "2026-08",
+      "accessDate": "2026-08-14",
+      "topic": "Durga Puja 2026 gathering context; ~295 × ~15 ≈ ~5,000 farmers; ₹1 lakh seed-funding concept; AI mobilisation; OmniSocial later",
+      "claimSupported": "These figures are a stated campaign concept / target from Ram Sir’s discussion. They are NOT a verified funded programme, government scheme, or guaranteed BKS commitment until formally approved.",
+      "credibility": "DIRECTIONAL — pending approval. Label PROPOSED in all UI."
+    }
+  ]
+}

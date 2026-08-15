@@ -1,0 +1,39 @@
+{
+  "meta": { "version": "1.0.0" },
+  "terminology": {
+    "canonical": [
+      "Bharatiya Krishak Samaj",
+      "BKS",
+      "annadata",
+      "National President",
+      "State President",
+      "State chapter",
+      "District",
+      "Block"
+    ],
+    "doNotUseAsThisBrand": [
+      "Bharat Krishak Samaj (live wordmark)",
+      "Farmers' Forum India (bks.org.in tagline)",
+      "Bharatiya Krushak Samaj (except inside Nibedita person-layer pending approval)"
+    ]
+  },
+  "voiceDo": [
+    "Lead with farmer dignity, not organisational self-congratulation.",
+    "Prefer verbs of work: organise, publish, verify, appoint, train.",
+    "Keep sentences short in social headlines.",
+    "Match language to audience: Odia for Odisha farmer-facing; Bengali for WB farmer-facing; Hindi/English for national."
+  ],
+  "voiceDont": [
+    "No invented membership counts.",
+    "No 'largest/oldest' claims without an approved source for THIS entity.",
+    "No political party names on BKS artifacts unless a verified event requires a factual caption.",
+    "No mixing KarmYog marketing voice into BKS official notices."
+  ],
+  "channels": {
+    "officialNotice": "Formal, dated, named officers, no emoji.",
+    "farmerFacing": "Local language, practical, respectful.",
+    "leadership": "Designation first after name.",
+    "event": "What, who, where, when — verified only.",
+    "social": "One claim. Seal present. Chapter named."
+  }
+}

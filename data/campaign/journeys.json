@@ -1,0 +1,22 @@
+{
+  "farmer": {
+    "plainGoal": "Leave knowing what integrated farming is, why it might matter on a small holding, and that BKS is proposing a community conversation — not a loan you have already been given.",
+    "steps": [
+      { "id": "f1", "title": "See the idea", "text": "The farm can hold more than one kind of work." },
+      { "id": "f2", "title": "See local examples", "text": "University and KVK work already exists in Bengal. Those are teachers, not BKS membership lists." },
+      { "id": "f3", "title": "See what BKS is asking", "text": "Join a Krishak Samaj conversation in your area. Formal lists are not open here." },
+      { "id": "f4", "title": "Ask in your language", "text": "A future AI helper should accept ordinary speech — village, crop, pond — without forcing ‘constituency’ as the first word." },
+      { "id": "f5", "title": "Do not wait for a promised lakh", "text": "₹1 lakh is a concept under approval. Nobody should plan household finance on it yet." }
+    ]
+  },
+  "donor": {
+    "plainGoal": "Leave knowing the problem, the proposed scale, and that money is not being taken on this page.",
+    "steps": [
+      { "id": "d1", "title": "The problem", "text": "Very small holdings, thin single-enterprise years, weak post-harvest and market power — as public institutions already describe." },
+      { "id": "d2", "title": "The proposed model", "text": "Knowledge + community mobilisation around IFS, with a seed-funding idea attached — pending rules." },
+      { "id": "d3", "title": "The scale", "text": "A West Bengal-wide sketch toward about five thousand farmers. Geography unit still needs approval." },
+      { "id": "d4", "title": "What ‘seed funding’ would mean", "text": "A one-time concept of ₹1 lakh per participating farmer. Not live. Not a government scheme." },
+      { "id": "d5", "title": "Later transparency", "text": "If approved, a future page should name the vehicle, eligibility, and how counts will be published. Those fields are empty on purpose today." }
+    ]
+  }
+}

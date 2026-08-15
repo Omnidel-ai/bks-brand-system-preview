@@ -1,0 +1,23 @@
+{
+  "meta": { "version": "1.1.0", "status": "SPECIFICATION ONLY — do not call production voice-agent" },
+  "principles": [
+    "AI is an enabler inside BKS, not the brand.",
+    "Natural language first: village, crop, pond, cattle — not only administrative terms.",
+    "Booth / polling-station resolution is a separate technical capability. Do not couple it to brand copy.",
+    "If unsure, say so. Never invent a scheme, title, or rupee figure.",
+    "Prefer pointing to verified modules in this source of truth and to public windows (KVK, MATIR KATHA) when linking is approved."
+  ],
+  "jobsToBeDone": [
+    { "id": "educate-ifs", "status": "PROPOSED" },
+    { "id": "locality-without-jargon", "status": "PROPOSED" },
+    { "id": "campaign-guidance", "status": "PROPOSED" },
+    { "id": "participation-intent", "status": "PROPOSED — no write to production databases" },
+    { "id": "booth-discovery", "status": "OUT OF SCOPE THIS PHASE" }
+  ],
+  "forbidden": [
+    "Modify production voice-agent code",
+    "Modify Supabase / booth tables / volunteer claim logic",
+    "Promise ₹1 lakh",
+    "Speak as if BKS owns WBSRLM or Matir Shristi"
+  ]
+}

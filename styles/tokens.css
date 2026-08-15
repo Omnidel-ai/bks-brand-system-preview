@@ -1,0 +1,105 @@
+/* BKS Master Brand System — tokens.css
+   Generated from data/tokens.json
+   Version 1.0.0 — DRAFT PENDING APPROVAL
+   Offline. No external font requirement.
+   When online, optional Baloo Da 2 / Hind Siliguri may be linked by the host.
+*/
+
+:root {
+  /* Logo-only pigments — do not use as UI fills */
+  --bks-logo-green-text: #0e5306;
+  --bks-logo-green-laurel: #196f0a;
+  --bks-logo-blue-annadata: #00168b;
+  --bks-logo-field-inner: #d6eba9;
+  --bks-logo-ring-cream: #fbf4c0;
+  --bks-logo-ink-line: #111111;
+
+  /* Digital UI — from WB production-matched CSS */
+  --color-brand-primary: #163a26;
+  --color-brand-primary-soft: #1f5237;
+  --color-brand-primary-tint: #e5efe1;
+  --color-brand-secondary: #c98a1f;
+  --color-brand-secondary-soft: #e7b64f;
+  --color-brand-secondary-tint: #fbeecb;
+  --color-brand-accent: #a6461f;
+  --color-brand-accent-tint: #f5e2d5;
+
+  --color-surface-default: #f6f1e4;
+  --color-surface-card: #fffdf7;
+  --color-surface-raised: #ffffff;
+  --color-surface-sunk: #ece2c8;
+  --color-surface-brand: #163a26;
+
+  --color-text-primary: #201a10;
+  --color-text-secondary: #4a3f2a;
+  --color-text-muted: #7a6d52;
+  --color-text-faint: #a99c7c;
+  --color-text-on-brand: #f3ecdb;
+  --color-text-on-brand-soft: #d9cfb4;
+  --color-text-inverse: #ffffff;
+  --color-text-brand: #163a26;
+  --color-badge-pending-ink: #7a5610;
+  --color-brand-primary-deep: #0f2818;
+  --color-brand-primary-mid: #2a6a46;
+  --color-brand-primary-mid-2: #3a7d56;
+  --color-page-wash-green: #e7f0df;
+  --color-page-wash-gold: #f7e7c4;
+
+  --color-border-default: #ddd0ab;
+  --color-border-strong: #b9a978;
+
+  --color-action-primary: #c98a1f;
+  --color-action-primary-hover: #e7b64f;
+  --color-action-primary-text: #201a10;
+  --color-action-primary-border: #b87a14;
+  --color-action-secondary-bg: #fffdf7;
+  --color-action-secondary-text: #163a26;
+  --hero-overlay: linear-gradient(115deg, color-mix(in srgb, var(--color-brand-primary) 94%, transparent) 0%, color-mix(in srgb, var(--color-brand-primary) 72%, transparent) 48%, color-mix(in srgb, var(--color-brand-primary) 40%, transparent) 100%);
+  --hero-media-ground: radial-gradient(800px 420px at 80% 20%, var(--color-brand-primary-soft) 0%, transparent 55%), linear-gradient(180deg, var(--color-brand-primary) 0%, var(--color-brand-primary-deep) 100%);
+  --hero-focal: 50% 38%;
+  --color-on-brand-border: color-mix(in srgb, var(--color-text-on-brand) 28%, transparent);
+
+  --font-display: "Baloo Da 2", "Baloo 2", "Nirmala UI", "Noto Sans Bengali", "Noto Sans Devanagari", "Noto Sans Oriya", system-ui, sans-serif;
+  --font-text: "Hind Siliguri", "Hind", "Nirmala UI", "Noto Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --size-caption: 0.8rem;
+  --size-body: 1.05rem;
+  --size-lede: 1.08rem;
+  --size-h3: 1.25rem;
+  --size-h2: clamp(1.6rem, 3.5vw, 2.3rem);
+  --size-h1: clamp(2rem, 5vw, 3.2rem);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 3px rgba(32, 26, 16, 0.10);
+  --shadow-md: 0 6px 20px rgba(32, 26, 16, 0.14);
+  --shadow-lift: 0 10px 30px rgba(22, 58, 38, 0.22);
+
+  --wrap: min(1120px, calc(100% - 2rem));
+  --tap-min: 48px;
+  --header-h: 72px;
+  --sidebar-w: 260px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

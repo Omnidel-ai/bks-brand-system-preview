@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "status": "SPECIFICATION ONLY — do not connect OmniSocial",
+    "consumer": "Future OmniSocial at omnidel.ai",
+    "principle": "OmniSocial resolves brand from this file. It must never rediscover or invent BKS."
+  },
+  "inputs": {
+    "required": ["contentType", "platform", "aspectRatio", "language"],
+    "optional": ["state", "campaign", "person", "photograph", "event", "headlineHint"]
+  },
+  "contentTypes": [
+    "social-creative",
+    "caption",
+    "headline",
+    "hashtags",
+    "website-artifact",
+    "announcement",
+    "poster",
+    "video-cover"
+  ],
+  "platforms": {
+    "instagram-feed": { "ratio": "1:1", "safe": { "top": 0.08, "right": 0.08, "bottom": 0.12, "left": 0.08 } },
+    "instagram-portrait": { "ratio": "4:5", "safe": { "top": 0.08, "right": 0.08, "bottom": 0.12, "left": 0.08 } },
+    "story-reel": { "ratio": "9:16", "safe": { "top": 0.14, "right": 0.08, "bottom": 0.18, "left": 0.08 } },
+    "youtube-thumb": { "ratio": "16:9", "safe": { "top": 0.08, "right": 0.08, "bottom": 0.12, "left": 0.08 } },
+    "facebook": { "ratio": "1:1", "alt": "16:9" },
+    "linkedin": { "ratio": "1.91:1", "alt": "1:1" },
+    "whatsapp": { "ratio": "1:1", "note": "Prefer less type, larger seal, local language" }
+  },
+  "resolution": {
+    "order": ["national-core", "state-layer", "campaign-layer", "person-layer", "platform-layer"],
+    "merge": {
+      "logo": "always national canonical seal",
+      "colours": "always national digital tokens unless an approved state override exists (none today)",
+      "type": "national roles + language fallback stack",
+      "wordmark": "Bharatiya Krishak Samaj + chapter name if state provided",
+      "person": "only if person id exists in leadership.json",
+      "language": "must be in state.languages or national.languages"
+    }
+  },
+  "layoutSlots": {
+    "social": [
+      { "slot": "logo", "placement": "top-left or top-right", "asset": "assets/logos/bks-logo.png", "min": "96px on 1080" },
+      { "slot": "eyebrow", "content": "Bharatiya Krishak Samaj · {state}" },
+      { "slot": "headline", "maxChars": 72, "font": "display" },
+      { "slot": "subtitle", "maxChars": 120, "font": "text" },
+      { "slot": "photograph", "optional": true, "realPeopleOnly": true },
+      { "slot": "personName", "ifPerson": true },
+      { "slot": "designation", "ifPerson": true, "mustBeVerified": true },
+      { "slot": "cta", "optional": true, "examples": ["Read on bkswbengal.org", "Join the chapter"] },
+      { "slot": "footer", "content": "BKS · {state} · {language}" },
+      { "slot": "campaignTag", "optional": true }
+    ]
+  },
+  "neverOverride": [
+    "canonical logo",
+    "approved colours",
+    "typography roles",
+    "leadership identity / titles",
+    "state identity naming",
+    "official terminology"
+  ],
+  "validation": [
+    { "id": "V1", "if": "logo missing or non-canonical file", "result": "FAIL" },
+    { "id": "V2", "if": "colour used not in tokens.global.color.digital or logo-only used as UI fill without approval", "result": "FAIL" },
+    { "id": "V3", "if": "person provided but designation not in leadership.json verified list", "result": "FAIL — omit designation" },
+    { "id": "V4", "if": "state is ka or mh and content invents local officers", "result": "FAIL" },
+    { "id": "V5", "if": "language not in chapter language list", "result": "FAIL — fall back to chapter fallbackLanguage" },
+    { "id": "V6", "if": "photograph is AI-generated person", "result": "FAIL" },
+    { "id": "V7", "if": "hashtags invent official campaign names", "result": "FAIL" },
+    { "id": "V8", "if": "uses bks.org.in identity or Ajay Vir Jakhar leadership", "result": "FAIL" },
+    { "id": "V9", "if": "KarmYog or OmniDEL logo replaces BKS seal", "result": "FAIL" },
+    { "id": "V10", "if": "white text on paddy gold", "result": "FAIL" },
+    { "id": "V11", "if": "presents ₹1 lakh seed funding or 5,000 farmers as an approved funded programme", "result": "FAIL — mark PROPOSED" },
+    { "id": "V12", "if": "IFS statistic or model result without sourceId", "result": "FAIL" },
+    { "id": "V13", "if": "Durga Puja creative replaces BKS seal with a festival mark or new palette", "result": "FAIL" },
+    { "id": "V14", "if": "uses 2026 assembly election party results in BKS voice", "result": "FAIL" }
+  ],
+  "campaignLayer": {
+    "id": "krishak-samaj-ifs-2026",
+    "status": "PROPOSED",
+    "seasonalTag": "durga-puja-2026",
+    "themes": ["integrated-farming", "krishak-samaj", "west-bengal-gathering", "farmer-mobilisation", "donor-architecture"],
+    "artifactTypes": ["explainer-tile", "journey-step", "proposed-stat", "knowledge-module", "seasonal-kicker"]
+  },
+  "example": {
+    "prompt": "Create an Odisha BKS Instagram announcement in Odia featuring Nibedita Ji",
+    "resolved": {
+      "core": "BKS seal + field green + paddy gold + Hind/Oriya stack",
+      "state": "BKS Odisha, languages include or",
+      "person": "Smt. Nibedita Nayak Baliarsingh — featured Odisha leadership; DO NOT print State President unless CONF-TITLE-001 is approved",
+      "platform": "instagram-feed 1:1 or instagram-portrait 4:5",
+      "language": "or with en fallback for any missing strings",
+      "output": ["social-creative", "caption", "headline"]
+    }
+  },
+  "hashtags": {
+    "status": "PENDING APPROVAL",
+    "doNotInvent": true,
+    "safeUntilApproved": []
+  }
+}
